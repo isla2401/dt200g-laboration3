@@ -1,23 +1,32 @@
+/* ===================================== GLOBALT ===================================== */
 * {
     box-sizing: border-box;
 }
 
 h1 {
-    font-family: "Londrina Solid", sans-serif;
+    font-family: "Kanit", sans-serif;
     font-size: 2.3rem;
+}
+
+h2 {
+    font-family: "Roboto Slab", serif;
 }
 
 p {
     font-size: 1.15rem;
+    line-height: 1.5;
 }
 
 body {
     padding: 0;
     margin: 0;
-    font-family: "Roboto", sans-serif;
+    font-family: "Roboto Slab", serif;
+    color: rgb(24, 24, 24);
     display: flex;
     flex-direction: column;
 }
+
+/* ===================================== HEADER ===================================== */
 
 header {
     background-color: rgb(24, 24, 24);
@@ -25,7 +34,8 @@ header {
     display: flex;
     justify-content: center;
     align-items: center;
-    font-family: "Londrina Solid", sans-serif;
+    font-family: "Kanit", sans-serif;
+    font-weight: bold;
     font-size: 1.4rem;
     padding: 0 5vw;
 }
@@ -52,11 +62,45 @@ header .current {
     text-decoration-thickness: 2px;
 }
 
+/* ===================================== MAIN ===================================== */
+
 main {
     position: relative;
     min-height: calc(100vh - 15rem);
     padding: 0 5vw;
 }
+
+/* ---------------------- Labb 3.1 ---------------------- */
+
+.text-container-1 {
+    overflow-wrap: break-word;
+    border-radius: 5px;
+    max-width: 45rem;
+    margin: 4rem auto;
+}
+
+iframe {
+    aspect-ratio: 16 / 9;
+    height: 100%;
+    width: 100%;
+}
+
+.question {
+    margin: 3rem 0;
+}
+
+.question ul {
+    list-style-type: none;
+    padding: 0;
+    margin-top: 2rem;
+}
+
+.question li {
+    font-size: 1.15rem;
+    margin: 1rem 0;
+}
+
+/* ---------------------- Labb 3.2 ---------------------- */
 
 #video-background {
     position: absolute;
@@ -68,16 +112,18 @@ main {
     z-index: -100;
 }
 
-.text-container {
+.text-container-2 {
     background-color: rgba(24, 24, 24, 0.95);
     color: white;
     padding: 1rem 2rem 3rem;
     margin: 5rem auto;
     overflow-wrap: break-word;
     border-radius: 5px;
-    max-width: 40rem;
+    max-width: 45rem;
     font-weight: 500;
 }
+
+/* ===================================== FOOTER ===================================== */
 
 footer {
     background-color: rgb(24, 24, 24);
