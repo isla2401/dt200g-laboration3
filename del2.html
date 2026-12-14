@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="sv">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Laboration 3.2</title>
+        <link rel="stylesheet" href="css/style.css">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Londrina+Solid:wght@100;300;400;900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+            rel="stylesheet"
+        >
+    </head>
+    <body>
+        <header>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Laboration 3.1</a></li>
+                    <li>
+                        <a href="del2.html" class="current">Laboration 3.2</a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <video id="video-background" autoplay muted loop>
+                <source src="videos/background.webm" type="video/webm">
+                <source src="videos/background.mp4" type="video/mp4">
+            </video>
+
+            <section class="text-container">
+                <h1>Videobakgrund</h1>
+                <p>
+                    Jag filmade videon med min Nothing CMF Phone 1 i 1080p med
+                    30 fps. Sedan använde jag DaVinci Resolve för att redigera
+                    klippen och ta bort ljudet.
+                </p>
+                <p>
+                    Den exporterade videon var ca 14 MB stor och därför använde
+                    jag HandBrake för att komprimera filmen. Jag sparade videon
+                    i WebM-format (med AV1 codec) för att få så liten filstorlek
+                    som möjligt utan att förlora för mycket kvalitet, men den
+                    blev ändå ca 2,5 MB i slutändan. Jag sparade även videon i
+                    MP4 (med H.264 codec), vilket blev ca 3 MB, och den används
+                    som fallback.
+                </p>
+                <p>
+                    För att infoga videobakgrunden har jag använt
+                    video-elementet med två sources. En för videon i WebM-format
+                    och en för MP4 som fallback. Jag har även lagt till
+                    attributen <code>autoplay</code>, <code>muted</code> och
+                    <code>loop</code>. Videon har ju inget ljud, men
+                    <code>muted</code> krävs för att videon ska kunna spelas upp
+                    automatiskt. Sedan har jag satt
+                    <code>position: absolute</code> och
+                    <code>z-index: -100</code> på video-elementet så att det
+                    hamnar bakom de andra elementen.
+                </p>
+            </section>
+        </main>
+        <footer>
+            <p>Laboration 3.2 - DT200G Grafisk teknik för webb</p>
+            <small>© 2026 Isac Larsson</small>
+        </footer>
+    </body>
+</html>
